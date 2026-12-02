@@ -1,0 +1,197 @@
+DUNN POST-HOC TEST - MON TOAN
+=================================================================
+
+Tong so thi sinh hop le: 7,797,128
+So cap so sanh: 28
+Tie correction: 0.9991982776
+Muc y nghia alpha: 0.05
+Phuong phap hieu chinh: Holm
+
+SO LUONG DU LIEU THEO NAM
+-----------------------------------------------------------------
+2018: 917,080 hop le | 4,440 khong hop le
+2019: 878,189 hop le | 4,405 khong hop le
+2020: 866,611 hop le | 3,906 khong hop le
+2021: 977,364 hop le | 10,340 khong hop le
+2022: 982,726 hop le | 12,715 khong hop le
+2023: 1,003,373 hop le | 18,687 khong hop le
+2024: 1,045,613 hop le | 15,992 khong hop le
+2025: 1,126,172 hop le | 4,964 khong hop le
+
+KET QUA DUNN POST-HOC
+=================================================================
+
+2018 vs 2019
+  Z statistic: -296.770600
+  P-value: < 1e-300 (log10=-19127.33)
+  Holm-adjusted P-value: < 1e-300 (log10=-19126.22)
+  Significant: True
+
+2018 vs 2020
+  Z statistic: -684.656904
+  P-value: < 1e-300 (log10=-101791.80)
+  Holm-adjusted P-value: < 1e-300 (log10=-101790.41)
+  Significant: True
+
+2018 vs 2021
+  Z statistic: -685.763315
+  P-value: < 1e-300 (log10=-102121.05)
+  Holm-adjusted P-value: < 1e-300 (log10=-102119.64)
+  Significant: True
+
+2018 vs 2022
+  Z statistic: -630.851622
+  P-value: < 1e-300 (log10=-86421.80)
+  Holm-adjusted P-value: < 1e-300 (log10=-86420.46)
+  Significant: True
+
+2018 vs 2023
+  Z statistic: -545.958064
+  P-value: < 1e-300 (log10=-64727.96)
+  Holm-adjusted P-value: < 1e-300 (log10=-64726.68)
+  Significant: True
+
+2018 vs 2024
+  Z statistic: -626.815588
+  P-value: < 1e-300 (log10=-85319.56)
+  Holm-adjusted P-value: < 1e-300 (log10=-85318.24)
+  Significant: True
+
+2018 vs 2025
+  Z statistic: 12.339447
+  P-value: 5.553576e-35
+  Holm-adjusted P-value: 5.553576e-35
+  Significant: True
+
+2019 vs 2020
+  Z statistic: -384.776409
+  P-value: < 1e-300 (log10=-32151.96)
+  Holm-adjusted P-value: < 1e-300 (log10=-32150.70)
+  Significant: True
+
+2019 vs 2021
+  Z statistic: -376.709503
+  P-value: < 1e-300 (log10=-30818.05)
+  Holm-adjusted P-value: < 1e-300 (log10=-30816.82)
+  Significant: True
+
+2019 vs 2022
+  Z statistic: -322.006259
+  P-value: < 1e-300 (log10=-22518.18)
+  Holm-adjusted P-value: < 1e-300 (log10=-22517.00)
+  Significant: True
+
+2019 vs 2023
+  Z statistic: -236.532202
+  P-value: < 1e-300 (log10=-12151.31)
+  Holm-adjusted P-value: < 1e-300 (log10=-12150.23)
+  Significant: True
+
+2019 vs 2024
+  Z statistic: -313.432816
+  P-value: < 1e-300 (log10=-21335.17)
+  Holm-adjusted P-value: < 1e-300 (log10=-21334.02)
+  Significant: True
+
+2019 vs 2025
+  Z statistic: 323.432281
+  P-value: < 1e-300 (log10=-22718.04)
+  Holm-adjusted P-value: < 1e-300 (log10=-22716.84)
+  Significant: True
+
+2020 vs 2021
+  Z statistic: 19.464264
+  P-value: 2.206433e-84
+  Holm-adjusted P-value: 6.619299e-84
+  Significant: True
+
+2020 vs 2022
+  Z statistic: 74.486178
+  P-value: < 1e-300 (log10=-1206.74)
+  Holm-adjusted P-value: < 1e-300 (log10=-1205.97)
+  Significant: True
+
+2020 vs 2023
+  Z statistic: 161.588491
+  P-value: < 1e-300 (log10=-5672.20)
+  Holm-adjusted P-value: < 1e-300 (log10=-5671.16)
+  Significant: True
+
+2020 vs 2024
+  Z statistic: 88.753483
+  P-value: < 1e-300 (log10=-1712.55)
+  Holm-adjusted P-value: < 1e-300 (log10=-1711.65)
+  Significant: True
+
+2020 vs 2025
+  Z statistic: 729.942904
+  P-value: < 1e-300 (log10=-115702.63)
+  Holm-adjusted P-value: < 1e-300 (log10=-115701.19)
+  Significant: True
+
+2021 vs 2022
+  Z statistic: 56.731516
+  P-value: < 1e-300 (log10=-700.73)
+  Holm-adjusted P-value: < 1e-300 (log10=-700.13)
+  Significant: True
+
+2021 vs 2023
+  Z statistic: 146.529119
+  P-value: < 1e-300 (log10=-4664.59)
+  Holm-adjusted P-value: < 1e-300 (log10=-4663.59)
+  Significant: True
+
+2021 vs 2024
+  Z statistic: 71.225585
+  P-value: < 1e-300 (log10=-1103.56)
+  Holm-adjusted P-value: < 1e-300 (log10=-1102.86)
+  Significant: True
+
+2021 vs 2025
+  Z statistic: 733.726790
+  P-value: < 1e-300 (log10=-116905.27)
+  Holm-adjusted P-value: < 1e-300 (log10=-116903.82)
+  Significant: True
+
+2022 vs 2023
+  Z statistic: 89.628243
+  P-value: < 1e-300 (log10=-1746.44)
+  Holm-adjusted P-value: < 1e-300 (log10=-1745.49)
+  Significant: True
+
+2022 vs 2024
+  Z statistic: 13.643019
+  P-value: 2.221691e-42
+  Holm-adjusted P-value: 4.443382e-42
+  Significant: True
+
+2022 vs 2025
+  Z statistic: 676.091238
+  P-value: < 1e-300 (log10=-99260.79)
+  Holm-adjusted P-value: < 1e-300 (log10=-99259.41)
+  Significant: True
+
+2023 vs 2024
+  Z statistic: -77.305771
+  P-value: < 1e-300 (log10=-1299.70)
+  Holm-adjusted P-value: < 1e-300 (log10=-1298.85)
+  Significant: True
+
+2023 vs 2025
+  Z statistic: 587.177699
+  P-value: < 1e-300 (log10=-74870.38)
+  Holm-adjusted P-value: < 1e-300 (log10=-74869.08)
+  Significant: True
+
+2024 vs 2025
+  Z statistic: 673.102807
+  P-value: < 1e-300 (log10=-98385.26)
+  Holm-adjusted P-value: < 1e-300 (log10=-98383.90)
+  Significant: True
+
+=================================================================
+TONG KET
+So cap co y nghia thong ke: 28/28
+So cap khong co y nghia thong ke: 0/28
+
+Ket luan: Cac cap nam co Holm-adjusted P-value < 0.05 co su khac biet co y nghia thong ke ve phan phoi diem Toan.

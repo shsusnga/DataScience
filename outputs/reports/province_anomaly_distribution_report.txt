@@ -1,0 +1,99 @@
+BAO CAO KIEM TRA PHAN PHOI DIEM CUA CAC TINH BAT THUONG
+===========================================================================
+So truong hop bat thuong: 6
+Cac chi so duoc tinh: Mean, Std, P10, P25, P50, P75, P90, IQR
+
+---------------------------------------------------------------------------
+Tinh 14 | 2018 -> 2019
+Robust Z-score: -4.846732883002891
+Loai bat thuong: Lower than yearly trend
+Nhan xet phan phoi: Biến động không đồng đều giữa các nhóm điểm
+
+Mean: 3.4020 -> 3.5031 (thay doi: +0.1011)
+P10: 2.0000 -> 2.0000 (thay doi: +0.0000)
+P25: 2.6000 -> 2.4000 (thay doi: -0.2000)
+P50: 3.2000 -> 3.2000 (thay doi: +0.0000)
+P75: 4.2000 -> 4.0000 (thay doi: -0.2000)
+P90: 5.2000 -> 5.6000 (thay doi: +0.4000)
+IQR: 1.6000 -> 1.6000 (thay doi: +0.0000)
+So thi sinh: 10193 -> 10425
+
+---------------------------------------------------------------------------
+Tinh 34 | 2019 -> 2020
+Robust Z-score: -4.92887629394775
+Loai bat thuong: Lower than yearly trend
+Nhan xet phan phoi: Toàn bộ các mốc phân vị đều tăng
+
+Mean: 5.5494 -> 6.1999 (thay doi: +0.6505)
+P10: 3.0000 -> 3.4000 (thay doi: +0.4000)
+P25: 4.2000 -> 4.8000 (thay doi: +0.6000)
+P50: 5.6000 -> 6.4000 (thay doi: +0.8000)
+P75: 7.0000 -> 7.8000 (thay doi: +0.8000)
+P90: 7.8000 -> 8.6000 (thay doi: +0.8000)
+IQR: 2.8000 -> 3.0000 (thay doi: +0.2000)
+So thi sinh: 16297 -> 7269
+
+---------------------------------------------------------------------------
+Tinh 14 | 2020 -> 2021
+Robust Z-score: 4.206608175475353
+Loai bat thuong: Higher than yearly trend
+Nhan xet phan phoi: Toàn bộ các mốc phân vị đều tăng
+
+Mean: 4.7562 -> 5.2591 (thay doi: +0.5029)
+P10: 2.6000 -> 3.2000 (thay doi: +0.6000)
+P25: 3.2000 -> 4.0000 (thay doi: +0.8000)
+P50: 4.6000 -> 5.2000 (thay doi: +0.6000)
+P75: 6.0000 -> 6.4000 (thay doi: +0.4000)
+P90: 7.4000 -> 7.8000 (thay doi: +0.4000)
+IQR: 2.8000 -> 2.4000 (thay doi: -0.4000)
+So thi sinh: 11529 -> 11034
+
+---------------------------------------------------------------------------
+Tinh 5 | 2020 -> 2021
+Robust Z-score: 3.5427318279127684
+Loai bat thuong: Higher than yearly trend
+Nhan xet phan phoi: Phần lớn phân phối tăng hoặc có mốc không đổi
+
+Mean: 4.5036 -> 4.9156 (thay doi: +0.4120)
+P10: 2.2000 -> 2.6000 (thay doi: +0.4000)
+P25: 2.8000 -> 3.4000 (thay doi: +0.6000)
+P50: 4.1000 -> 4.6000 (thay doi: +0.5000)
+P75: 5.8000 -> 6.2000 (thay doi: +0.4000)
+P90: 7.6000 -> 7.6000 (thay doi: +0.0000)
+IQR: 3.0000 -> 2.8000 (thay doi: -0.2000)
+So thi sinh: 5596 -> 5458
+
+---------------------------------------------------------------------------
+Tinh 43 | 2022 -> 2023
+Robust Z-score: 4.396354440073519
+Loai bat thuong: Higher than yearly trend
+Nhan xet phan phoi: Biến động không đồng đều giữa các nhóm điểm
+
+Mean: 6.2323 -> 6.2778 (thay doi: +0.0455)
+P10: 3.6000 -> 4.2000 (thay doi: +0.6000)
+P25: 5.0000 -> 5.2000 (thay doi: +0.2000)
+P50: 6.6000 -> 6.6000 (thay doi: +0.0000)
+P75: 7.6000 -> 7.4000 (thay doi: -0.2000)
+P90: 8.2000 -> 8.0000 (thay doi: -0.2000)
+IQR: 2.6000 -> 2.2000 (thay doi: -0.4000)
+So thi sinh: 10597 -> 10752
+
+---------------------------------------------------------------------------
+Tinh 9 | 2023 -> 2024
+Robust Z-score: 3.7798776891173755
+Loai bat thuong: Higher than yearly trend
+Nhan xet phan phoi: Toàn bộ các mốc phân vị đều tăng
+
+Mean: 5.6024 -> 6.0875 (thay doi: +0.4852)
+P10: 3.4000 -> 4.2000 (thay doi: +0.8000)
+P25: 4.4000 -> 5.2000 (thay doi: +0.8000)
+P50: 5.6000 -> 6.2000 (thay doi: +0.6000)
+P75: 6.8000 -> 7.2000 (thay doi: +0.4000)
+P90: 7.6000 -> 7.8000 (thay doi: +0.2000)
+IQR: 2.4000 -> 2.0000 (thay doi: -0.4000)
+So thi sinh: 8198 -> 8789
+
+===========================================================================
+LUU Y:
+Robust Z-score chi phat hien bien dong tuong doi so voi cac tinh khac.
+Phan tich phan phoi giup mo ta nhom diem nao bien dong, khong tu no chung minh nguyen nhan hay hanh vi gian lan.

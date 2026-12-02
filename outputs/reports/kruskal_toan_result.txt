@@ -1,0 +1,8 @@
+KIEM DINH KRUSKAL-WALLIS - MON TOAN
+So nhom nam: 8
+So thi sinh: 7,797,128
+H statistic: 1313629.970301
+P-value: 0
+Epsilon squared: 0.168475
+
+Ket luan: Co bang chung thong ke cho thay phan phoi diem Toan khac biet giua cac nam.

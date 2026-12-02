@@ -1,0 +1,1544 @@
+PHAN TICH CHENH LECH DIEM THI GIUA CAC TINH
+===========================================================================
+Phuong phap: P90 - P10
+Pham vi: 2018 - 2025
+Gia tri diem hop le: 0 den 10
+Luu y: Mon GDCD chi co du lieu 2018 - 2024 (nam 2025 mon nay doi sang Giao duc kinh te va phap luat, khong dua vao so sanh).
+Xu huong chung (trung binh cac mon) chi tinh tren 8 mon co du lieu ca 8 nam.
+
+P90-P10 TRUNG BINH CHUNG (8 MON) THEO NAM:
+  2018: 3.4647
+  2019: 3.6286
+  2020: 3.7307
+  2021: 3.9630
+  2022: 3.8326
+  2023: 3.6546
+  2024: 3.7400
+  2025: 4.0267
+
+===========================================================================
+MON: Toan
+===========================================================================
+
+NAM 2018
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 917,080
+P90-P10 trung binh giua cac tinh: 3.5873
+P90-P10 trung vi giua cac tinh: 3.6000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 28: P10=2.40, P90=6.80, Gap=4.40, N=35,055
+Tinh 1: P10=2.80, P90=7.00, Gap=4.20, N=78,805
+Tinh 16: P10=2.80, P90=7.00, Gap=4.20, N=12,565
+Tinh 22: P10=2.80, P90=7.00, Gap=4.20, N=12,860
+Tinh 29: P10=2.60, P90=6.80, Gap=4.20, N=31,204
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=3.60, P90=6.60, Gap=3.00, N=11,263
+Tinh 2: P10=3.80, P90=6.80, Gap=3.00, N=78,033
+Tinh 7: P10=2.80, P90=5.80, Gap=3.00, N=3,175
+Tinh 60: P10=3.40, P90=6.40, Gap=3.00, N=5,335
+Tinh 11: P10=2.40, P90=5.60, Gap=3.20, N=2,831
+
+NAM 2019
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 878,189
+P90-P10 trung binh giua cac tinh: 4.2952
+P90-P10 trung vi giua cac tinh: 4.4000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 28: P10=2.60, P90=8.00, Gap=5.40, N=34,667
+Tinh 12: P10=2.60, P90=7.60, Gap=5.00, N=14,299
+Tinh 17: P10=2.60, P90=7.60, Gap=5.00, N=14,072
+Tinh 22: P10=3.00, P90=8.00, Gap=5.00, N=12,329
+Tinh 29: P10=3.00, P90=8.00, Gap=5.00, N=32,108
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 2: P10=4.60, P90=8.00, Gap=3.40, N=70,159
+Tinh 14: P10=2.00, P90=5.60, Gap=3.60, N=10,425
+Tinh 44: P10=4.20, P90=7.80, Gap=3.60, N=10,817
+Tinh 51: P10=4.00, P90=7.60, Gap=3.60, N=15,656
+Tinh 56: P10=4.00, P90=7.60, Gap=3.60, N=11,273
+
+NAM 2020
+--------------------------------------------------
+So tinh co du lieu: 62
+So thi sinh: 866,611
+P90-P10 trung binh giua cac tinh: 4.5419
+P90-P10 trung vi giua cac tinh: 4.6000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 28: P10=3.00, P90=8.80, Gap=5.80, N=34,507
+Tinh 17: P10=3.00, P90=8.60, Gap=5.60, N=14,496
+Tinh 23: P10=2.40, P90=8.00, Gap=5.60, N=9,100
+Tinh 35: P10=3.40, P90=8.80, Gap=5.40, N=11,908
+Tinh 6: P10=2.60, P90=8.00, Gap=5.40, N=4,448
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 2: P10=5.60, P90=8.80, Gap=3.20, N=74,204
+Tinh 44: P10=5.40, P90=8.80, Gap=3.40, N=11,326
+Tinh 25: P10=5.60, P90=9.20, Gap=3.60, N=18,628
+Tinh 60: P10=5.00, P90=8.60, Gap=3.60, N=5,554
+Tinh 52: P10=5.20, P90=8.80, Gap=3.60, N=11,404
+
+NAM 2021
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 977,364
+P90-P10 trung binh giua cac tinh: 4.2203
+P90-P10 trung vi giua cac tinh: 4.2000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 23: P10=2.80, P90=8.00, Gap=5.20, N=9,323
+Tinh 28: P10=3.40, P90=8.60, Gap=5.20, N=39,503
+Tinh 17: P10=3.40, P90=8.40, Gap=5.00, N=16,166
+Tinh 40: P10=3.40, P90=8.40, Gap=5.00, N=19,522
+Tinh 5: P10=2.60, P90=7.60, Gap=5.00, N=5,458
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 2: P10=5.40, P90=8.60, Gap=3.20, N=85,579
+Tinh 44: P10=5.40, P90=8.60, Gap=3.20, N=12,890
+Tinh 56: P10=4.80, P90=8.20, Gap=3.40, N=12,994
+Tinh 57: P10=4.80, P90=8.20, Gap=3.40, N=11,207
+Tinh 25: P10=5.40, P90=8.80, Gap=3.40, N=20,786
+
+NAM 2022
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 982,726
+P90-P10 trung binh giua cac tinh: 4.2314
+P90-P10 trung vi giua cac tinh: 4.4000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 28: P10=3.20, P90=8.40, Gap=5.20, N=36,933
+Tinh 40: P10=3.00, P90=8.20, Gap=5.20, N=20,122
+Tinh 23: P10=3.00, P90=8.00, Gap=5.00, N=9,430
+Tinh 6: P10=2.80, P90=7.80, Gap=5.00, N=4,757
+Tinh 12: P10=3.20, P90=8.20, Gap=5.00, N=14,809
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=5.60, P90=8.40, Gap=2.80, N=12,685
+Tinh 2: P10=5.40, P90=8.40, Gap=3.00, N=84,094
+Tinh 25: P10=5.60, P90=8.60, Gap=3.00, N=19,667
+Tinh 49: P10=4.80, P90=8.20, Gap=3.40, N=15,145
+Tinh 60: P10=4.80, P90=8.20, Gap=3.40, N=6,209
+
+NAM 2023
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 1,003,373
+P90-P10 trung binh giua cac tinh: 4.1016
+P90-P10 trung vi giua cac tinh: 4.2000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 12: P10=3.00, P90=8.00, Gap=5.00, N=15,873
+Tinh 40: P10=3.00, P90=8.00, Gap=5.00, N=20,698
+Tinh 6: P10=2.60, P90=7.60, Gap=5.00, N=4,686
+Tinh 28: P10=3.20, P90=8.20, Gap=5.00, N=35,783
+Tinh 17: P10=3.20, P90=8.00, Gap=4.80, N=15,737
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=5.60, P90=8.20, Gap=2.60, N=13,997
+Tinh 2: P10=5.40, P90=8.20, Gap=2.80, N=83,655
+Tinh 25: P10=5.40, P90=8.40, Gap=3.00, N=20,254
+Tinh 52: P10=4.80, P90=8.00, Gap=3.20, N=12,760
+Tinh 53: P10=4.80, P90=8.00, Gap=3.20, N=15,222
+
+NAM 2024
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 1,045,613
+P90-P10 trung binh giua cac tinh: 3.9283
+P90-P10 trung vi giua cac tinh: 4.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 28: P10=3.60, P90=8.40, Gap=4.80, N=37,921
+Tinh 40: P10=3.20, P90=8.00, Gap=4.80, N=20,578
+Tinh 6: P10=2.80, P90=7.60, Gap=4.80, N=5,115
+Tinh 12: P10=3.40, P90=8.20, Gap=4.80, N=16,469
+Tinh 17: P10=3.60, P90=8.20, Gap=4.60, N=17,689
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=5.60, P90=8.40, Gap=2.80, N=15,041
+Tinh 52: P10=5.20, P90=8.20, Gap=3.00, N=12,506
+Tinh 2: P10=5.40, P90=8.40, Gap=3.00, N=86,491
+Tinh 25: P10=5.60, P90=8.60, Gap=3.00, N=21,653
+Tinh 53: P10=5.00, P90=8.20, Gap=3.20, N=16,070
+
+NAM 2025
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 1,126,172
+P90-P10 trung binh giua cac tinh: 4.0429
+P90-P10 trung vi giua cac tinh: 3.9000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 28: P10=2.35, P90=7.50, Gap=5.15, N=40,105
+Tinh 19: P10=2.95, P90=8.00, Gap=5.05, N=19,308
+Tinh 1: P10=2.85, P90=7.75, Gap=4.90, N=120,277
+Tinh 16: P10=3.25, P90=8.00, Gap=4.75, N=16,201
+Tinh 29: P10=2.75, P90=7.50, Gap=4.75, N=39,012
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 11: P10=2.25, P90=5.50, Gap=3.25, N=3,065
+Tinh 5: P10=1.95, P90=5.25, Gap=3.30, N=7,047
+Tinh 7: P10=2.45, P90=5.75, Gap=3.30, N=4,178
+Tinh 14: P10=2.10, P90=5.50, Gap=3.40, N=12,380
+Tinh 49: P10=3.10, P90=6.50, Gap=3.40, N=15,662
+
+===========================================================================
+MON: Ngu Van
+===========================================================================
+
+NAM 2018
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 901,410
+P90-P10 trung binh giua cac tinh: 3.7302
+P90-P10 trung vi giua cac tinh: 3.7500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 6: P10=3.00, P90=8.00, Gap=5.00, N=4,496
+Tinh 11: P10=3.50, P90=8.00, Gap=4.50, N=2,827
+Tinh 5: P10=2.25, P90=6.75, Gap=4.50, N=5,237
+Tinh 1: P10=3.25, P90=7.50, Gap=4.25, N=77,685
+Tinh 10: P10=3.25, P90=7.50, Gap=4.25, N=8,853
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 2: P10=4.00, P90=6.75, Gap=2.75, N=75,507
+Tinh 44: P10=4.25, P90=7.00, Gap=2.75, N=11,028
+Tinh 60: P10=4.75, P90=7.50, Gap=2.75, N=5,285
+Tinh 25: P10=4.50, P90=7.50, Gap=3.00, N=19,382
+Tinh 46: P10=3.75, P90=6.75, Gap=3.00, N=8,749
+
+NAM 2019
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 868,062
+P90-P10 trung binh giua cac tinh: 3.2177
+P90-P10 trung vi giua cac tinh: 3.2500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 10: P10=2.75, P90=7.00, Gap=4.25, N=8,634
+Tinh 6: P10=2.75, P90=7.00, Gap=4.25, N=4,658
+Tinh 11: P10=3.25, P90=7.25, Gap=4.00, N=2,815
+Tinh 17: P10=3.00, P90=7.00, Gap=4.00, N=13,952
+Tinh 19: P10=3.25, P90=7.00, Gap=3.75, N=14,124
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 47: P10=4.50, P90=6.75, Gap=2.25, N=10,721
+Tinh 2: P10=4.75, P90=7.25, Gap=2.50, N=68,586
+Tinh 25: P10=4.75, P90=7.25, Gap=2.50, N=18,034
+Tinh 42: P10=4.25, P90=6.75, Gap=2.50, N=13,664
+Tinh 44: P10=4.50, P90=7.00, Gap=2.50, N=10,643
+
+NAM 2020
+--------------------------------------------------
+So tinh co du lieu: 62
+So thi sinh: 856,596
+P90-P10 trung binh giua cac tinh: 2.9658
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 17: P10=4.00, P90=8.00, Gap=4.00, N=14,417
+Tinh 5: P10=3.25, P90=7.25, Gap=4.00, N=5,545
+Tinh 6: P10=3.75, P90=7.75, Gap=4.00, N=4,501
+Tinh 10: P10=4.00, P90=7.75, Gap=3.75, N=8,382
+Tinh 19: P10=4.25, P90=8.00, Gap=3.75, N=14,474
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 25: P10=6.25, P90=8.25, Gap=2.00, N=18,408
+Tinh 44: P10=6.25, P90=8.25, Gap=2.00, N=11,175
+Tinh 2: P10=5.50, P90=7.75, Gap=2.25, N=72,647
+Tinh 47: P10=5.75, P90=8.00, Gap=2.25, N=10,762
+Tinh 57: P10=5.50, P90=7.75, Gap=2.25, N=10,075
+
+NAM 2021
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 974,441
+P90-P10 trung binh giua cac tinh: 3.3056
+P90-P10 trung vi giua cac tinh: 3.2500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 17: P10=4.00, P90=8.25, Gap=4.25, N=16,140
+Tinh 35: P10=4.25, P90=8.50, Gap=4.25, N=11,669
+Tinh 5: P10=3.25, P90=7.50, Gap=4.25, N=5,530
+Tinh 10: P10=4.00, P90=8.00, Gap=4.00, N=9,373
+Tinh 23: P10=4.00, P90=8.00, Gap=4.00, N=9,335
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 60: P10=5.75, P90=8.00, Gap=2.25, N=6,208
+Tinh 2: P10=5.25, P90=7.75, Gap=2.50, N=84,598
+Tinh 25: P10=5.50, P90=8.00, Gap=2.50, N=20,522
+Tinh 44: P10=5.50, P90=8.00, Gap=2.50, N=12,764
+Tinh 50: P10=5.50, P90=8.00, Gap=2.50, N=10,378
+
+NAM 2022
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 981,407
+P90-P10 trung binh giua cac tinh: 3.2120
+P90-P10 trung vi giua cac tinh: 3.2500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 17: P10=4.00, P90=8.25, Gap=4.25, N=15,458
+Tinh 10: P10=3.75, P90=7.75, Gap=4.00, N=9,458
+Tinh 35: P10=4.50, P90=8.50, Gap=4.00, N=13,167
+Tinh 5: P10=3.25, P90=7.25, Gap=4.00, N=5,809
+Tinh 6: P10=3.75, P90=7.75, Gap=4.00, N=4,945
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=6.00, P90=8.25, Gap=2.25, N=12,640
+Tinh 2: P10=5.00, P90=7.50, Gap=2.50, N=83,072
+Tinh 25: P10=6.00, P90=8.50, Gap=2.50, N=19,401
+Tinh 47: P10=5.25, P90=7.83, Gap=2.58, N=12,588
+Tinh 16: P10=6.00, P90=8.75, Gap=2.75, N=13,691
+
+NAM 2023
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 1,008,239
+P90-P10 trung binh giua cac tinh: 3.0925
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 6: P10=3.50, P90=8.00, Gap=4.50, N=4,935
+Tinh 10: P10=4.00, P90=8.00, Gap=4.00, N=9,214
+Tinh 17: P10=4.50, P90=8.50, Gap=4.00, N=15,824
+Tinh 35: P10=4.75, P90=8.75, Gap=4.00, N=13,726
+Tinh 5: P10=3.25, P90=7.25, Gap=4.00, N=6,219
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=6.00, P90=8.25, Gap=2.25, N=14,043
+Tinh 16: P10=6.50, P90=9.00, Gap=2.50, N=13,899
+Tinh 2: P10=5.25, P90=7.75, Gap=2.50, N=83,114
+Tinh 24: P10=6.50, P90=9.00, Gap=2.50, N=9,520
+Tinh 25: P10=6.00, P90=8.50, Gap=2.50, N=20,171
+
+NAM 2024
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 1,050,101
+P90-P10 trung binh giua cac tinh: 3.0234
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 17: P10=5.00, P90=9.00, Gap=4.00, N=17,715
+Tinh 35: P10=4.75, P90=8.75, Gap=4.00, N=14,266
+Tinh 5: P10=4.00, P90=8.00, Gap=4.00, N=6,881
+Tinh 6: P10=3.75, P90=7.75, Gap=4.00, N=5,383
+Tinh 10: P10=4.75, P90=8.50, Gap=3.75, N=9,351
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 29: P10=6.75, P90=9.00, Gap=2.25, N=36,273
+Tinh 44: P10=6.25, P90=8.50, Gap=2.25, N=15,062
+Tinh 58: P10=7.00, P90=9.25, Gap=2.25, N=9,606
+Tinh 60: P10=6.25, P90=8.50, Gap=2.25, N=6,291
+Tinh 28: P10=6.67, P90=9.00, Gap=2.33, N=38,149
+
+NAM 2025
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 1,126,726
+P90-P10 trung binh giua cac tinh: 2.9722
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 5: P10=3.75, P90=8.00, Gap=4.25, N=7,108
+Tinh 6: P10=4.00, P90=8.00, Gap=4.00, N=4,947
+Tinh 10: P10=4.25, P90=8.00, Gap=3.75, N=9,556
+Tinh 17: P10=5.00, P90=8.75, Gap=3.75, N=19,434
+Tinh 22: P10=4.50, P90=8.25, Gap=3.75, N=17,928
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 16: P10=6.75, P90=8.75, Gap=2.00, N=16,202
+Tinh 44: P10=5.75, P90=7.75, Gap=2.00, N=16,701
+Tinh 2: P10=6.00, P90=8.25, Gap=2.25, N=96,193
+Tinh 29: P10=6.75, P90=9.00, Gap=2.25, N=39,062
+Tinh 30: P10=6.75, P90=9.00, Gap=2.25, N=16,894
+
+===========================================================================
+MON: Ngoai Ngu
+===========================================================================
+
+NAM 2018
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 816,588
+P90-P10 trung binh giua cac tinh: 3.2635
+P90-P10 trung vi giua cac tinh: 3.2000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=2.40, P90=7.60, Gap=5.20, N=68,977
+Tinh 2: P10=3.00, P90=7.60, Gap=4.60, N=69,760
+Tinh 3: P10=2.40, P90=6.80, Gap=4.40, N=18,120
+Tinh 4: P10=2.40, P90=6.80, Gap=4.40, N=10,105
+Tinh 52: P10=2.60, P90=7.00, Gap=4.40, N=10,472
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 5: P10=2.00, P90=4.00, Gap=2.00, N=4,697
+Tinh 14: P10=2.00, P90=4.20, Gap=2.20, N=8,369
+Tinh 62: P10=2.00, P90=4.20, Gap=2.20, N=4,376
+Tinh 7: P10=2.20, P90=4.40, Gap=2.20, N=2,516
+Tinh 64: P10=2.20, P90=4.60, Gap=2.40, N=5,748
+
+NAM 2019
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 791,935
+P90-P10 trung binh giua cac tinh: 3.9175
+P90-P10 trung vi giua cac tinh: 4.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=2.40, P90=8.60, Gap=6.20, N=65,008
+Tinh 3: P10=2.60, P90=7.80, Gap=5.20, N=16,819
+Tinh 4: P10=2.60, P90=7.80, Gap=5.20, N=9,203
+Tinh 2: P10=3.40, P90=8.40, Gap=5.00, N=63,190
+Tinh 16: P10=2.60, P90=7.40, Gap=4.80, N=9,389
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 14: P10=2.00, P90=4.20, Gap=2.20, N=8,964
+Tinh 5: P10=2.00, P90=4.40, Gap=2.40, N=4,575
+Tinh 7: P10=2.80, P90=5.20, Gap=2.40, N=2,710
+Tinh 62: P10=2.40, P90=5.00, Gap=2.60, N=4,620
+Tinh 23: P10=2.00, P90=4.80, Gap=2.80, N=7,744
+
+NAM 2020
+--------------------------------------------------
+So tinh co du lieu: 62
+So thi sinh: 772,125
+P90-P10 trung binh giua cac tinh: 4.0584
+P90-P10 trung vi giua cac tinh: 4.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=2.60, P90=8.40, Gap=5.80, N=67,998
+Tinh 3: P10=2.80, P90=8.00, Gap=5.20, N=16,749
+Tinh 17: P10=2.20, P90=7.20, Gap=5.00, N=12,301
+Tinh 41: P10=2.60, P90=7.60, Gap=5.00, N=11,441
+Tinh 2: P10=3.60, P90=8.40, Gap=4.80, N=66,165
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 14: P10=2.00, P90=4.80, Gap=2.80, N=9,660
+Tinh 5: P10=2.00, P90=4.80, Gap=2.80, N=5,086
+Tinh 62: P10=2.40, P90=5.20, Gap=2.80, N=4,731
+Tinh 7: P10=2.60, P90=5.40, Gap=2.80, N=2,638
+Tinh 23: P10=2.00, P90=5.20, Gap=3.20, N=7,952
+
+NAM 2021
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 868,289
+P90-P10 trung binh giua cac tinh: 5.4508
+P90-P10 trung vi giua cac tinh: 5.4000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=3.00, P90=9.40, Gap=6.40, N=86,888
+Tinh 28: P10=2.60, P90=8.80, Gap=6.20, N=33,927
+Tinh 17: P10=3.00, P90=9.20, Gap=6.20, N=13,648
+Tinh 22: P10=3.00, P90=9.00, Gap=6.00, N=10,068
+Tinh 29: P10=2.60, P90=8.60, Gap=6.00, N=31,308
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 7: P10=3.40, P90=6.80, Gap=3.40, N=3,101
+Tinh 62: P10=2.80, P90=7.00, Gap=4.20, N=5,264
+Tinh 14: P10=2.60, P90=7.00, Gap=4.40, N=9,599
+Tinh 5: P10=2.40, P90=7.00, Gap=4.60, N=4,996
+Tinh 44: P10=4.40, P90=9.20, Gap=4.80, N=10,628
+
+NAM 2022
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 870,609
+P90-P10 trung binh giua cac tinh: 4.6381
+P90-P10 trung vi giua cac tinh: 4.6000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=2.80, P90=8.80, Gap=6.00, N=81,922
+Tinh 4: P10=3.00, P90=8.60, Gap=5.60, N=11,004
+Tinh 22: P10=2.60, P90=8.00, Gap=5.40, N=11,328
+Tinh 33: P10=2.60, P90=8.00, Gap=5.40, N=12,340
+Tinh 17: P10=2.80, P90=8.20, Gap=5.40, N=12,662
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 62: P10=2.60, P90=5.60, Gap=3.00, N=5,528
+Tinh 7: P10=2.80, P90=5.80, Gap=3.00, N=3,167
+Tinh 14: P10=2.60, P90=6.00, Gap=3.40, N=9,528
+Tinh 5: P10=2.20, P90=6.00, Gap=3.80, N=5,222
+Tinh 61: P10=2.80, P90=6.60, Gap=3.80, N=10,350
+
+NAM 2023
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 880,997
+P90-P10 trung binh giua cac tinh: 4.7356
+P90-P10 trung vi giua cac tinh: 4.8000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=3.00, P90=9.00, Gap=6.00, N=84,597
+Tinh 4: P10=3.20, P90=8.80, Gap=5.60, N=11,221
+Tinh 17: P10=3.00, P90=8.40, Gap=5.40, N=12,689
+Tinh 19: P10=3.40, P90=8.80, Gap=5.40, N=14,328
+Tinh 28: P10=2.60, P90=8.00, Gap=5.40, N=31,471
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 62: P10=2.60, P90=5.80, Gap=3.20, N=5,888
+Tinh 7: P10=2.80, P90=6.20, Gap=3.40, N=3,452
+Tinh 14: P10=2.60, P90=6.20, Gap=3.60, N=10,096
+Tinh 64: P10=2.60, P90=6.60, Gap=4.00, N=6,335
+Tinh 5: P10=2.20, P90=6.20, Gap=4.00, N=5,504
+
+NAM 2024
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 912,705
+P90-P10 trung binh giua cac tinh: 4.5279
+P90-P10 trung vi giua cac tinh: 4.6000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=3.20, P90=9.00, Gap=5.80, N=89,232
+Tinh 41: P10=3.00, P90=8.40, Gap=5.40, N=12,227
+Tinh 48: P10=3.20, P90=8.40, Gap=5.20, N=27,160
+Tinh 3: P10=3.40, P90=8.60, Gap=5.20, N=22,188
+Tinh 4: P10=3.40, P90=8.60, Gap=5.20, N=11,376
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 62: P10=2.60, P90=5.80, Gap=3.20, N=6,107
+Tinh 7: P10=2.74, P90=6.00, Gap=3.26, N=3,758
+Tinh 14: P10=2.80, P90=6.20, Gap=3.40, N=10,454
+Tinh 5: P10=2.20, P90=6.00, Gap=3.80, N=6,031
+Tinh 57: P10=3.80, P90=7.60, Gap=3.80, N=9,560
+
+NAM 2025
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 357,723
+P90-P10 trung binh giua cac tinh: 3.6857
+P90-P10 trung vi giua cac tinh: 3.7500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 10: P10=3.25, P90=7.75, Gap=4.50, N=1,507
+Tinh 23: P10=3.25, P90=7.75, Gap=4.50, N=1,440
+Tinh 1: P10=3.75, P90=8.00, Gap=4.25, N=60,962
+Tinh 17: P10=3.50, P90=7.75, Gap=4.25, N=6,138
+Tinh 62: P10=3.50, P90=7.75, Gap=4.25, N=580
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 47: P10=3.50, P90=6.50, Gap=3.00, N=4,427
+Tinh 16: P10=4.00, P90=7.25, Gap=3.25, N=5,633
+Tinh 44: P10=4.25, P90=7.50, Gap=3.25, N=6,479
+Tinh 46: P10=3.50, P90=6.75, Gap=3.25, N=2,838
+Tinh 49: P10=3.25, P90=6.50, Gap=3.25, N=5,212
+
+===========================================================================
+MON: Vat Li
+===========================================================================
+
+NAM 2018
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 386,796
+P90-P10 trung binh giua cac tinh: 3.9591
+P90-P10 trung vi giua cac tinh: 4.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 22: P10=2.50, P90=7.50, Gap=5.00, N=5,318
+Tinh 28: P10=2.50, P90=7.50, Gap=5.00, N=12,808
+Tinh 30: P10=2.50, P90=7.50, Gap=5.00, N=5,202
+Tinh 1: P10=2.75, P90=7.50, Gap=4.75, N=31,670
+Tinh 15: P10=2.75, P90=7.50, Gap=4.75, N=3,187
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=3.50, P90=6.75, Gap=3.25, N=6,466
+Tinh 51: P10=3.50, P90=6.75, Gap=3.25, N=7,354
+Tinh 54: P10=3.00, P90=6.25, Gap=3.25, N=5,131
+Tinh 58: P10=3.00, P90=6.25, Gap=3.25, N=2,792
+Tinh 7: P10=3.00, P90=6.25, Gap=3.25, N=643
+
+NAM 2019
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 334,982
+P90-P10 trung binh giua cac tinh: 4.0337
+P90-P10 trung vi giua cac tinh: 4.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=3.00, P90=8.00, Gap=5.00, N=26,927
+Tinh 22: P10=2.75, P90=7.75, Gap=5.00, N=4,784
+Tinh 23: P10=2.50, P90=7.50, Gap=5.00, N=1,578
+Tinh 28: P10=2.75, P90=7.75, Gap=5.00, N=11,206
+Tinh 12: P10=2.75, P90=7.50, Gap=4.75, N=4,092
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=4.25, P90=7.50, Gap=3.25, N=5,339
+Tinh 51: P10=4.00, P90=7.25, Gap=3.25, N=6,763
+Tinh 58: P10=3.50, P90=6.75, Gap=3.25, N=2,379
+Tinh 25: P10=4.25, P90=7.75, Gap=3.50, N=9,390
+Tinh 42: P10=4.00, P90=7.50, Gap=3.50, N=5,379
+
+NAM 2020
+--------------------------------------------------
+So tinh co du lieu: 62
+So thi sinh: 293,294
+P90-P10 trung binh giua cac tinh: 3.8230
+P90-P10 trung vi giua cac tinh: 3.7500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 23: P10=3.50, P90=8.50, Gap=5.00, N=1,154
+Tinh 5: P10=3.25, P90=8.25, Gap=5.00, N=530
+Tinh 14: P10=3.50, P90=8.25, Gap=4.75, N=911
+Tinh 28: P10=3.75, P90=8.50, Gap=4.75, N=9,483
+Tinh 29: P10=3.75, P90=8.50, Gap=4.75, N=8,648
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 25: P10=5.50, P90=8.50, Gap=3.00, N=9,226
+Tinh 44: P10=5.25, P90=8.25, Gap=3.00, N=5,230
+Tinh 56: P10=5.00, P90=8.00, Gap=3.00, N=4,351
+Tinh 19: P10=5.25, P90=8.50, Gap=3.25, N=5,050
+Tinh 27: P10=5.25, P90=8.50, Gap=3.25, N=3,228
+
+NAM 2021
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 345,084
+P90-P10 trung binh giua cac tinh: 3.5159
+P90-P10 trung vi giua cac tinh: 3.5000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 29: P10=4.25, P90=8.50, Gap=4.25, N=10,123
+Tinh 1: P10=4.50, P90=8.50, Gap=4.00, N=31,018
+Tinh 28: P10=4.50, P90=8.50, Gap=4.00, N=10,853
+Tinh 40: P10=4.25, P90=8.25, Gap=4.00, N=6,745
+Tinh 62: P10=4.00, P90=8.00, Gap=4.00, N=827
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 25: P10=5.25, P90=8.25, Gap=3.00, N=10,411
+Tinh 42: P10=5.00, P90=8.00, Gap=3.00, N=5,247
+Tinh 44: P10=5.25, P90=8.25, Gap=3.00, N=5,849
+Tinh 47: P10=5.00, P90=8.00, Gap=3.00, N=3,827
+Tinh 51: P10=5.00, P90=8.00, Gap=3.00, N=4,519
+
+NAM 2022
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 325,523
+P90-P10 trung binh giua cac tinh: 3.6373
+P90-P10 trung vi giua cac tinh: 3.7500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=4.50, P90=8.75, Gap=4.25, N=26,137
+Tinh 40: P10=4.00, P90=8.25, Gap=4.25, N=6,394
+Tinh 5: P10=4.25, P90=8.50, Gap=4.25, N=492
+Tinh 10: P10=4.50, P90=8.50, Gap=4.00, N=1,227
+Tinh 12: P10=4.50, P90=8.50, Gap=4.00, N=3,229
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 19: P10=6.00, P90=8.75, Gap=2.75, N=5,493
+Tinh 27: P10=5.75, P90=8.75, Gap=3.00, N=3,320
+Tinh 37: P10=5.50, P90=8.50, Gap=3.00, N=6,065
+Tinh 44: P10=5.50, P90=8.50, Gap=3.00, N=5,654
+Tinh 51: P10=5.00, P90=8.00, Gap=3.00, N=6,816
+
+NAM 2023
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 327,189
+P90-P10 trung binh giua cac tinh: 3.8183
+P90-P10 trung vi giua cac tinh: 3.7500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 28: P10=4.25, P90=8.75, Gap=4.50, N=8,787
+Tinh 40: P10=3.75, P90=8.25, Gap=4.50, N=6,349
+Tinh 62: P10=3.75, P90=8.25, Gap=4.50, N=764
+Tinh 12: P10=4.25, P90=8.50, Gap=4.25, N=3,194
+Tinh 14: P10=4.25, P90=8.50, Gap=4.25, N=990
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 16: P10=5.50, P90=8.75, Gap=3.25, N=4,123
+Tinh 19: P10=5.50, P90=8.75, Gap=3.25, N=5,941
+Tinh 25: P10=5.25, P90=8.50, Gap=3.25, N=9,765
+Tinh 37: P10=5.00, P90=8.25, Gap=3.25, N=6,312
+Tinh 51: P10=4.75, P90=8.00, Gap=3.25, N=6,780
+
+NAM 2024
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 345,615
+P90-P10 trung binh giua cac tinh: 4.1877
+P90-P10 trung vi giua cac tinh: 4.2500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=4.00, P90=8.75, Gap=4.75, N=29,394
+Tinh 22: P10=4.00, P90=8.75, Gap=4.75, N=4,777
+Tinh 39: P10=3.75, P90=8.50, Gap=4.75, N=3,214
+Tinh 40: P10=3.75, P90=8.50, Gap=4.75, N=6,277
+Tinh 5: P10=3.50, P90=8.25, Gap=4.75, N=486
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 16: P10=5.50, P90=8.95, Gap=3.45, N=3,933
+Tinh 19: P10=5.50, P90=9.00, Gap=3.50, N=6,225
+Tinh 25: P10=5.25, P90=8.75, Gap=3.50, N=10,399
+Tinh 44: P10=5.00, P90=8.50, Gap=3.50, N=7,485
+Tinh 27: P10=5.00, P90=8.75, Gap=3.75, N=3,795
+
+NAM 2025
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 347,599
+P90-P10 trung binh giua cac tinh: 3.9721
+P90-P10 trung vi giua cac tinh: 4.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 28: P10=4.60, P90=9.25, Gap=4.65, N=9,967
+Tinh 13: P10=4.60, P90=9.00, Gap=4.40, N=1,202
+Tinh 5: P10=4.10, P90=8.50, Gap=4.40, N=808
+Tinh 62: P10=4.35, P90=8.75, Gap=4.40, N=913
+Tinh 1: P10=5.00, P90=9.25, Gap=4.25, N=34,042
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 48: P10=5.00, P90=8.50, Gap=3.50, N=12,320
+Tinh 52: P10=5.00, P90=8.50, Gap=3.50, N=6,603
+Tinh 46: P10=4.95, P90=8.50, Gap=3.55, N=3,351
+Tinh 51: P10=5.10, P90=8.75, Gap=3.65, N=6,191
+Tinh 56: P10=4.85, P90=8.50, Gap=3.65, N=4,187
+
+===========================================================================
+MON: Hoa Hoc
+===========================================================================
+
+NAM 2018
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 389,468
+P90-P10 trung binh giua cac tinh: 3.9115
+P90-P10 trung vi giua cac tinh: 3.7500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 22: P10=2.50, P90=7.42, Gap=4.92, N=5,314
+Tinh 1: P10=2.50, P90=7.25, Gap=4.75, N=31,785
+Tinh 28: P10=2.50, P90=7.25, Gap=4.75, N=12,906
+Tinh 15: P10=3.00, P90=7.50, Gap=4.50, N=3,226
+Tinh 17: P10=2.75, P90=7.25, Gap=4.50, N=3,603
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 56: P10=3.25, P90=6.50, Gap=3.25, N=5,455
+Tinh 60: P10=3.25, P90=6.50, Gap=3.25, N=2,234
+Tinh 42: P10=3.25, P90=6.75, Gap=3.50, N=6,489
+Tinh 44: P10=3.25, P90=6.75, Gap=3.50, N=6,418
+Tinh 45: P10=3.00, P90=6.50, Gap=3.50, N=2,143
+
+NAM 2019
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 338,767
+P90-P10 trung binh giua cac tinh: 3.9988
+P90-P10 trung vi giua cac tinh: 4.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 22: P10=2.50, P90=7.50, Gap=5.00, N=4,816
+Tinh 23: P10=2.25, P90=7.25, Gap=5.00, N=1,597
+Tinh 1: P10=2.75, P90=7.50, Gap=4.75, N=26,984
+Tinh 12: P10=2.50, P90=7.25, Gap=4.75, N=4,144
+Tinh 28: P10=2.75, P90=7.50, Gap=4.75, N=11,289
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 42: P10=4.00, P90=7.25, Gap=3.25, N=5,416
+Tinh 44: P10=4.00, P90=7.25, Gap=3.25, N=5,419
+Tinh 50: P10=3.75, P90=7.00, Gap=3.25, N=6,192
+Tinh 51: P10=3.75, P90=7.00, Gap=3.25, N=6,855
+Tinh 56: P10=3.75, P90=7.00, Gap=3.25, N=4,820
+
+NAM 2020
+--------------------------------------------------
+So tinh co du lieu: 62
+So thi sinh: 295,543
+P90-P10 trung binh giua cac tinh: 4.1165
+P90-P10 trung vi giua cac tinh: 4.2500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=3.75, P90=8.75, Gap=5.00, N=24,251
+Tinh 28: P10=3.75, P90=8.75, Gap=5.00, N=9,539
+Tinh 29: P10=3.75, P90=8.75, Gap=5.00, N=8,769
+Tinh 17: P10=3.75, P90=8.50, Gap=4.75, N=2,625
+Tinh 22: P10=4.25, P90=9.00, Gap=4.75, N=3,526
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=5.25, P90=8.50, Gap=3.25, N=5,253
+Tinh 56: P10=5.00, P90=8.25, Gap=3.25, N=4,417
+Tinh 47: P10=4.75, P90=8.25, Gap=3.50, N=3,341
+Tinh 49: P10=4.75, P90=8.25, Gap=3.50, N=6,771
+Tinh 50: P10=4.75, P90=8.25, Gap=3.50, N=5,709
+
+NAM 2021
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 346,719
+P90-P10 trung binh giua cac tinh: 4.0460
+P90-P10 trung vi giua cac tinh: 4.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=3.50, P90=8.50, Gap=5.00, N=31,043
+Tinh 17: P10=3.75, P90=8.50, Gap=4.75, N=3,139
+Tinh 28: P10=4.00, P90=8.75, Gap=4.75, N=10,885
+Tinh 18: P10=4.00, P90=8.50, Gap=4.50, N=4,895
+Tinh 19: P10=4.25, P90=8.75, Gap=4.50, N=6,015
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=5.25, P90=8.50, Gap=3.25, N=5,830
+Tinh 51: P10=5.00, P90=8.25, Gap=3.25, N=4,545
+Tinh 56: P10=5.00, P90=8.25, Gap=3.25, N=4,838
+Tinh 57: P10=5.00, P90=8.25, Gap=3.25, N=3,799
+Tinh 11: P10=4.75, P90=8.25, Gap=3.50, N=298
+
+NAM 2022
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 327,367
+P90-P10 trung binh giua cac tinh: 4.0024
+P90-P10 trung vi giua cac tinh: 4.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=3.50, P90=8.75, Gap=5.25, N=26,169
+Tinh 28: P10=4.00, P90=8.75, Gap=4.75, N=9,365
+Tinh 40: P10=3.75, P90=8.50, Gap=4.75, N=6,414
+Tinh 17: P10=4.00, P90=8.50, Gap=4.50, N=2,676
+Tinh 4: P10=4.00, P90=8.50, Gap=4.50, N=5,341
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 9: P10=5.75, P90=8.75, Gap=3.00, N=1,053
+Tinh 44: P10=5.25, P90=8.50, Gap=3.25, N=5,665
+Tinh 27: P10=5.35, P90=8.75, Gap=3.40, N=3,335
+Tinh 13: P10=5.25, P90=8.75, Gap=3.50, N=869
+Tinh 25: P10=5.25, P90=8.75, Gap=3.50, N=9,904
+
+NAM 2023
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 328,118
+P90-P10 trung binh giua cac tinh: 3.5742
+P90-P10 trung vi giua cac tinh: 3.5000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=3.75, P90=8.50, Gap=4.75, N=26,021
+Tinh 4: P10=4.00, P90=8.50, Gap=4.50, N=5,408
+Tinh 10: P10=4.25, P90=8.50, Gap=4.25, N=1,167
+Tinh 17: P10=4.25, P90=8.50, Gap=4.25, N=2,833
+Tinh 28: P10=4.50, P90=8.75, Gap=4.25, N=8,797
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=5.75, P90=8.50, Gap=2.75, N=6,646
+Tinh 9: P10=5.75, P90=8.50, Gap=2.75, N=1,056
+Tinh 16: P10=5.50, P90=8.50, Gap=3.00, N=4,119
+Tinh 21: P10=5.50, P90=8.50, Gap=3.00, N=7,379
+Tinh 36: P10=5.25, P90=8.25, Gap=3.00, N=1,475
+
+NAM 2024
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 346,518
+P90-P10 trung binh giua cac tinh: 4.2179
+P90-P10 trung vi giua cac tinh: 4.2500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 1: P10=3.75, P90=8.75, Gap=5.00, N=29,349
+Tinh 4: P10=3.75, P90=8.75, Gap=5.00, N=5,896
+Tinh 8: P10=3.75, P90=8.75, Gap=5.00, N=1,389
+Tinh 17: P10=4.00, P90=8.75, Gap=4.75, N=3,287
+Tinh 18: P10=4.25, P90=9.00, Gap=4.75, N=5,375
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 9: P10=5.75, P90=9.00, Gap=3.25, N=1,157
+Tinh 44: P10=5.25, P90=8.75, Gap=3.50, N=7,494
+Tinh 56: P10=5.00, P90=8.50, Gap=3.50, N=4,090
+Tinh 25: P10=5.25, P90=9.00, Gap=3.75, N=10,414
+Tinh 31: P10=5.00, P90=8.75, Gap=3.75, N=2,077
+
+NAM 2025
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 240,135
+P90-P10 trung binh giua cac tinh: 4.7447
+P90-P10 trung vi giua cac tinh: 4.7500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 28: P10=3.50, P90=8.75, Gap=5.25, N=8,444
+Tinh 4: P10=3.75, P90=9.00, Gap=5.25, N=3,535
+Tinh 14: P10=3.34, P90=8.50, Gap=5.16, N=1,329
+Tinh 15: P10=3.85, P90=9.00, Gap=5.15, N=2,813
+Tinh 23: P10=3.60, P90=8.75, Gap=5.15, N=1,317
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 57: P10=4.00, P90=8.25, Gap=4.25, N=2,611
+Tinh 46: P10=3.60, P90=8.00, Gap=4.40, N=2,682
+Tinh 49: P10=3.60, P90=8.00, Gap=4.40, N=4,848
+Tinh 51: P10=3.85, P90=8.25, Gap=4.40, N=4,707
+Tinh 60: P10=3.85, P90=8.25, Gap=4.40, N=1,829
+
+===========================================================================
+MON: Sinh Hoc
+===========================================================================
+
+NAM 2018
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 383,390
+P90-P10 trung binh giua cac tinh: 3.0992
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 13: P10=2.75, P90=6.25, Gap=3.50, N=1,174
+Tinh 15: P10=3.00, P90=6.50, Gap=3.50, N=3,156
+Tinh 17: P10=2.75, P90=6.25, Gap=3.50, N=3,494
+Tinh 30: P10=2.75, P90=6.25, Gap=3.50, N=5,068
+Tinh 33: P10=3.00, P90=6.50, Gap=3.50, N=4,565
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 25: P10=3.50, P90=6.25, Gap=2.75, N=10,114
+Tinh 44: P10=3.50, P90=6.25, Gap=2.75, N=6,266
+Tinh 49: P10=3.25, P90=6.00, Gap=2.75, N=8,735
+Tinh 5: P10=2.75, P90=5.50, Gap=2.75, N=789
+Tinh 52: P10=3.00, P90=5.75, Gap=2.75, N=6,635
+
+NAM 2019
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 333,854
+P90-P10 trung binh giua cac tinh: 2.9583
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 55: P10=3.50, P90=7.00, Gap=3.50, N=4,303
+Tinh 23: P10=2.75, P90=6.12, Gap=3.38, N=1,566
+Tinh 10: P10=3.25, P90=6.50, Gap=3.25, N=1,055
+Tinh 11: P10=3.25, P90=6.50, Gap=3.25, N=286
+Tinh 12: P10=2.75, P90=6.00, Gap=3.25, N=4,076
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 25: P10=3.75, P90=6.25, Gap=2.50, N=9,343
+Tinh 53: P10=3.50, P90=6.00, Gap=2.50, N=8,463
+Tinh 16: P10=3.50, P90=6.25, Gap=2.75, N=3,753
+Tinh 2: P10=3.50, P90=6.25, Gap=2.75, N=42,626
+Tinh 24: P10=3.50, P90=6.25, Gap=2.75, N=2,778
+
+NAM 2020
+--------------------------------------------------
+So tinh co du lieu: 62
+So thi sinh: 290,384
+P90-P10 trung binh giua cac tinh: 3.3359
+P90-P10 trung vi giua cac tinh: 3.2500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 23: P10=3.25, P90=7.50, Gap=4.25, N=1,107
+Tinh 12: P10=3.50, P90=7.50, Gap=4.00, N=3,150
+Tinh 13: P10=3.75, P90=7.75, Gap=4.00, N=792
+Tinh 30: P10=3.50, P90=7.50, Gap=4.00, N=3,480
+Tinh 14: P10=4.00, P90=7.75, Gap=3.75, N=886
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=4.75, P90=7.50, Gap=2.75, N=5,186
+Tinh 57: P10=5.00, P90=7.75, Gap=2.75, N=3,342
+Tinh 25: P10=4.50, P90=7.50, Gap=3.00, N=9,126
+Tinh 42: P10=4.50, P90=7.50, Gap=3.00, N=4,807
+Tinh 46: P10=4.25, P90=7.25, Gap=3.00, N=3,690
+
+NAM 2021
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 341,289
+P90-P10 trung binh giua cac tinh: 3.6258
+P90-P10 trung vi giua cac tinh: 3.5000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 14: P10=3.75, P90=8.00, Gap=4.25, N=1,013
+Tinh 23: P10=3.25, P90=7.50, Gap=4.25, N=1,279
+Tinh 29: P10=3.25, P90=7.50, Gap=4.25, N=9,934
+Tinh 30: P10=3.50, P90=7.75, Gap=4.25, N=4,231
+Tinh 9: P10=4.25, P90=8.47, Gap=4.22, N=1,042
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=4.75, P90=7.75, Gap=3.00, N=5,720
+Tinh 16: P10=4.25, P90=7.50, Gap=3.25, N=4,054
+Tinh 25: P10=4.25, P90=7.50, Gap=3.25, N=10,252
+Tinh 3: P10=4.00, P90=7.25, Gap=3.25, N=8,652
+Tinh 35: P10=3.50, P90=6.75, Gap=3.25, N=4,815
+
+NAM 2022
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 322,198
+P90-P10 trung binh giua cac tinh: 3.7103
+P90-P10 trung vi giua cac tinh: 3.7500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 55: P10=3.50, P90=8.00, Gap=4.50, N=4,519
+Tinh 13: P10=3.50, P90=7.75, Gap=4.25, N=849
+Tinh 15: P10=3.50, P90=7.75, Gap=4.25, N=2,991
+Tinh 23: P10=3.25, P90=7.50, Gap=4.25, N=1,207
+Tinh 62: P10=3.25, P90=7.50, Gap=4.25, N=740
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 52: P10=3.25, P90=6.25, Gap=3.00, N=6,657
+Tinh 35: P10=3.00, P90=6.25, Gap=3.25, N=4,715
+Tinh 41: P10=3.25, P90=6.50, Gap=3.25, N=5,979
+Tinh 45: P10=3.25, P90=6.50, Gap=3.25, N=1,634
+Tinh 48: P10=3.25, P90=6.50, Gap=3.25, N=10,676
+
+NAM 2023
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 324,625
+P90-P10 trung binh giua cac tinh: 3.0063
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 5: P10=4.25, P90=8.00, Gap=3.75, N=442
+Tinh 12: P10=4.50, P90=8.00, Gap=3.50, N=3,163
+Tinh 13: P10=4.50, P90=8.00, Gap=3.50, N=814
+Tinh 22: P10=4.25, P90=7.75, Gap=3.50, N=4,204
+Tinh 28: P10=4.50, P90=8.00, Gap=3.50, N=8,662
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 25: P10=5.50, P90=8.00, Gap=2.50, N=9,715
+Tinh 44: P10=5.75, P90=8.25, Gap=2.50, N=6,578
+Tinh 47: P10=5.25, P90=7.75, Gap=2.50, N=3,854
+Tinh 56: P10=5.50, P90=8.00, Gap=2.50, N=3,975
+Tinh 57: P10=5.75, P90=8.25, Gap=2.50, N=3,180
+
+NAM 2024
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 342,378
+P90-P10 trung binh giua cac tinh: 3.0897
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 13: P10=4.50, P90=8.25, Gap=3.75, N=862
+Tinh 33: P10=4.50, P90=8.00, Gap=3.50, N=3,909
+Tinh 4: P10=4.00, P90=7.50, Gap=3.50, N=5,820
+Tinh 5: P10=4.25, P90=7.75, Gap=3.50, N=468
+Tinh 55: P10=4.75, P90=8.25, Gap=3.50, N=5,066
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 9: P10=6.00, P90=8.50, Gap=2.50, N=1,129
+Tinh 16: P10=5.50, P90=8.25, Gap=2.75, N=3,880
+Tinh 25: P10=5.25, P90=8.00, Gap=2.75, N=10,319
+Tinh 27: P10=5.50, P90=8.25, Gap=2.75, N=3,760
+Tinh 44: P10=5.25, P90=8.00, Gap=2.75, N=7,415
+
+NAM 2025
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 69,895
+P90-P10 trung binh giua cac tinh: 3.9548
+P90-P10 trung vi giua cac tinh: 3.9400
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 28: P10=3.35, P90=8.00, Gap=4.65, N=2,140
+Tinh 41: P10=3.60, P90=8.19, Gap=4.59, N=695
+Tinh 36: P10=3.42, P90=8.00, Gap=4.58, N=308
+Tinh 33: P10=3.60, P90=8.13, Gap=4.53, N=1,089
+Tinh 32: P10=3.58, P90=8.10, Gap=4.52, N=457
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 5: P10=2.75, P90=5.75, Gap=3.00, N=1,097
+Tinh 6: P10=3.35, P90=6.50, Gap=3.15, N=359
+Tinh 57: P10=4.25, P90=7.50, Gap=3.25, N=1,265
+Tinh 7: P10=3.10, P90=6.50, Gap=3.40, N=637
+Tinh 58: P10=3.57, P90=7.00, Gap=3.43, N=1,155
+
+===========================================================================
+MON: Lich Su
+===========================================================================
+
+NAM 2018
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 565,683
+P90-P10 trung binh giua cac tinh: 3.0119
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 11: P10=2.50, P90=6.00, Gap=3.50, N=2,596
+Tinh 16: P10=2.50, P90=6.00, Gap=3.50, N=8,429
+Tinh 24: P10=2.50, P90=6.00, Gap=3.50, N=5,768
+Tinh 27: P10=2.50, P90=6.00, Gap=3.50, N=6,065
+Tinh 61: P10=2.50, P90=6.00, Gap=3.50, N=5,067
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 34: P10=2.50, P90=5.00, Gap=2.50, N=12,471
+Tinh 48: P10=2.50, P90=5.00, Gap=2.50, N=16,870
+Tinh 5: P10=2.25, P90=4.75, Gap=2.50, N=4,779
+Tinh 14: P10=2.25, P90=5.00, Gap=2.75, N=9,254
+Tinh 18: P10=2.50, P90=5.25, Gap=2.75, N=14,482
+
+NAM 2019
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 570,033
+P90-P10 trung binh giua cac tinh: 3.5516
+P90-P10 trung vi giua cac tinh: 3.5000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 16: P10=2.75, P90=7.00, Gap=4.25, N=8,378
+Tinh 15: P10=2.75, P90=6.75, Gap=4.00, N=10,745
+Tinh 24: P10=3.00, P90=7.00, Gap=4.00, N=5,739
+Tinh 25: P10=3.00, P90=7.00, Gap=4.00, N=8,774
+Tinh 27: P10=3.00, P90=7.00, Gap=4.00, N=5,839
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 14: P10=2.25, P90=5.25, Gap=3.00, N=9,504
+Tinh 37: P10=2.75, P90=5.75, Gap=3.00, N=11,549
+Tinh 12: P10=2.50, P90=5.75, Gap=3.25, N=11,106
+Tinh 19: P10=2.75, P90=6.00, Gap=3.25, N=9,305
+Tinh 23: P10=2.50, P90=5.75, Gap=3.25, N=7,761
+
+NAM 2020
+--------------------------------------------------
+So tinh co du lieu: 62
+So thi sinh: 568,605
+P90-P10 trung binh giua cac tinh: 4.1290
+P90-P10 trung vi giua cac tinh: 4.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 6: P10=3.25, P90=8.00, Gap=4.75, N=4,070
+Tinh 62: P10=3.25, P90=8.00, Gap=4.75, N=4,802
+Tinh 15: P10=3.50, P90=8.00, Gap=4.50, N=10,925
+Tinh 16: P10=3.50, P90=8.00, Gap=4.50, N=8,561
+Tinh 24: P10=3.75, P90=8.25, Gap=4.50, N=5,718
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 34: P10=3.00, P90=6.75, Gap=3.75, N=5,146
+Tinh 37: P10=3.00, P90=6.75, Gap=3.75, N=10,952
+Tinh 39: P10=3.00, P90=6.75, Gap=3.75, N=6,516
+Tinh 5: P10=2.75, P90=6.50, Gap=3.75, N=5,057
+Tinh 59: P10=3.25, P90=7.00, Gap=3.75, N=5,940
+
+NAM 2021
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 634,726
+P90-P10 trung binh giua cac tinh: 4.6230
+P90-P10 trung vi giua cac tinh: 4.5000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 15: P10=3.00, P90=8.25, Gap=5.25, N=12,715
+Tinh 62: P10=2.75, P90=8.00, Gap=5.25, N=5,378
+Tinh 11: P10=3.00, P90=8.00, Gap=5.00, N=2,559
+Tinh 14: P10=2.50, P90=7.50, Gap=5.00, N=10,265
+Tinh 16: P10=3.25, P90=8.25, Gap=5.00, N=9,710
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 2: P10=3.25, P90=7.50, Gap=4.25, N=34,367
+Tinh 21: P10=3.00, P90=7.25, Gap=4.25, N=15,343
+Tinh 33: P10=2.75, P90=7.00, Gap=4.25, N=8,942
+Tinh 34: P10=2.50, P90=6.75, Gap=4.25, N=10,607
+Tinh 42: P10=3.00, P90=7.25, Gap=4.25, N=8,767
+
+NAM 2022
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 659,662
+P90-P10 trung binh giua cac tinh: 4.1667
+P90-P10 trung vi giua cac tinh: 4.2500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 10: P10=4.00, P90=8.50, Gap=4.50, N=8,244
+Tinh 12: P10=3.75, P90=8.25, Gap=4.50, N=11,707
+Tinh 17: P10=3.75, P90=8.25, Gap=4.50, N=12,807
+Tinh 23: P10=4.00, P90=8.50, Gap=4.50, N=8,287
+Tinh 24: P10=4.25, P90=8.75, Gap=4.50, N=6,191
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 19: P10=4.75, P90=8.50, Gap=3.75, N=10,239
+Tinh 2: P10=4.50, P90=8.25, Gap=3.75, N=36,476
+Tinh 37: P10=4.50, P90=8.25, Gap=3.75, N=12,348
+Tinh 44: P10=5.00, P90=8.75, Gap=3.75, N=7,033
+Tinh 50: P10=4.50, P90=8.25, Gap=3.75, N=8,963
+
+NAM 2023
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 683,447
+P90-P10 trung binh giua cac tinh: 4.0032
+P90-P10 trung vi giua cac tinh: 4.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 11: P10=4.00, P90=8.50, Gap=4.50, N=2,569
+Tinh 6: P10=3.75, P90=8.25, Gap=4.50, N=4,332
+Tinh 62: P10=3.75, P90=8.25, Gap=4.50, N=5,845
+Tinh 10: P10=3.75, P90=8.00, Gap=4.25, N=8,073
+Tinh 12: P10=3.75, P90=8.00, Gap=4.25, N=12,826
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 37: P10=4.25, P90=7.75, Gap=3.50, N=12,458
+Tinh 42: P10=4.25, P90=7.75, Gap=3.50, N=9,498
+Tinh 18: P10=4.25, P90=8.00, Gap=3.75, N=15,906
+Tinh 2: P10=4.25, P90=8.00, Gap=3.75, N=36,549
+Tinh 31: P10=4.25, P90=8.00, Gap=3.75, N=9,083
+
+NAM 2024
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 706,214
+P90-P10 trung binh giua cac tinh: 3.7500
+P90-P10 trung vi giua cac tinh: 3.7500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 11: P10=4.50, P90=8.75, Gap=4.25, N=2,842
+Tinh 23: P10=4.50, P90=8.75, Gap=4.25, N=8,468
+Tinh 28: P10=4.50, P90=8.75, Gap=4.25, N=28,518
+Tinh 5: P10=3.75, P90=8.00, Gap=4.25, N=6,352
+Tinh 6: P10=4.50, P90=8.75, Gap=4.25, N=4,746
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 2: P10=5.00, P90=8.25, Gap=3.25, N=36,799
+Tinh 37: P10=4.75, P90=8.00, Gap=3.25, N=12,700
+Tinh 44: P10=5.50, P90=8.75, Gap=3.25, N=7,607
+Tinh 53: P10=5.00, P90=8.25, Gap=3.25, N=8,559
+Tinh 19: P10=5.25, P90=8.75, Gap=3.50, N=11,255
+
+NAM 2025
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 481,293
+P90-P10 trung binh giua cac tinh: 4.2556
+P90-P10 trung vi giua cac tinh: 4.2500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 14: P10=4.00, P90=8.75, Gap=4.75, N=6,968
+Tinh 62: P10=4.00, P90=8.75, Gap=4.75, N=4,662
+Tinh 10: P10=4.10, P90=8.75, Gap=4.65, N=5,688
+Tinh 12: P10=3.85, P90=8.50, Gap=4.65, N=9,955
+Tinh 13: P10=3.95, P90=8.50, Gap=4.55, N=5,884
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=5.25, P90=8.75, Gap=3.50, N=5,210
+Tinh 57: P10=4.75, P90=8.50, Gap=3.75, N=4,300
+Tinh 60: P10=5.00, P90=8.75, Gap=3.75, N=3,578
+Tinh 52: P10=4.70, P90=8.50, Gap=3.80, N=3,212
+Tinh 49: P10=4.60, P90=8.50, Gap=3.90, N=4,877
+
+===========================================================================
+MON: Dia Li
+===========================================================================
+
+NAM 2018
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 549,268
+P90-P10 trung binh giua cac tinh: 3.1548
+P90-P10 trung vi giua cac tinh: 3.2500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 62: P10=3.50, P90=7.25, Gap=3.75, N=4,308
+Tinh 10: P10=3.75, P90=7.25, Gap=3.50, N=7,573
+Tinh 14: P10=3.00, P90=6.50, Gap=3.50, N=8,826
+Tinh 16: P10=4.25, P90=7.75, Gap=3.50, N=8,201
+Tinh 23: P10=3.25, P90=6.75, Gap=3.50, N=7,524
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 2: P10=4.25, P90=7.00, Gap=2.75, N=27,266
+Tinh 47: P10=4.25, P90=7.00, Gap=2.75, N=6,723
+Tinh 48: P10=4.00, P90=6.75, Gap=2.75, N=16,548
+Tinh 51: P10=4.50, P90=7.25, Gap=2.75, N=8,479
+Tinh 52: P10=4.25, P90=7.00, Gap=2.75, N=5,031
+
+NAM 2019
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 562,749
+P90-P10 trung binh giua cac tinh: 3.0563
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 14: P10=3.25, P90=6.75, Gap=3.50, N=9,366
+Tinh 23: P10=3.75, P90=7.25, Gap=3.50, N=7,674
+Tinh 36: P10=4.00, P90=7.50, Gap=3.50, N=2,684
+Tinh 38: P10=4.00, P90=7.50, Gap=3.50, N=8,753
+Tinh 5: P10=3.50, P90=7.00, Gap=3.50, N=4,629
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 18: P10=4.75, P90=7.50, Gap=2.75, N=14,744
+Tinh 2: P10=4.75, P90=7.50, Gap=2.75, N=26,610
+Tinh 25: P10=5.00, P90=7.75, Gap=2.75, N=8,732
+Tinh 26: P10=4.75, P90=7.50, Gap=2.75, N=10,023
+Tinh 37: P10=4.50, P90=7.25, Gap=2.75, N=11,409
+
+NAM 2020
+--------------------------------------------------
+So tinh co du lieu: 62
+So thi sinh: 555,096
+P90-P10 trung binh giua cac tinh: 2.8750
+P90-P10 trung vi giua cac tinh: 2.7500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 5: P10=4.00, P90=7.75, Gap=3.75, N=4,883
+Tinh 23: P10=4.50, P90=8.00, Gap=3.50, N=7,779
+Tinh 35: P10=4.50, P90=8.00, Gap=3.50, N=7,011
+Tinh 6: P10=4.75, P90=8.25, Gap=3.50, N=3,875
+Tinh 62: P10=4.75, P90=8.25, Gap=3.50, N=4,458
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 2: P10=5.50, P90=8.00, Gap=2.50, N=29,603
+Tinh 25: P10=6.00, P90=8.50, Gap=2.50, N=9,248
+Tinh 42: P10=5.75, P90=8.25, Gap=2.50, N=8,328
+Tinh 44: P10=6.00, P90=8.50, Gap=2.50, N=5,859
+Tinh 46: P10=5.50, P90=8.00, Gap=2.50, N=4,554
+
+NAM 2021
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 628,878
+P90-P10 trung binh giua cac tinh: 2.9167
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 5: P10=4.50, P90=8.00, Gap=3.50, N=4,958
+Tinh 6: P10=5.00, P90=8.50, Gap=3.50, N=4,008
+Tinh 14: P10=5.00, P90=8.25, Gap=3.25, N=10,156
+Tinh 23: P10=5.00, P90=8.25, Gap=3.25, N=7,961
+Tinh 28: P10=5.25, P90=8.50, Gap=3.25, N=28,553
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 2: P10=5.75, P90=8.25, Gap=2.50, N=33,965
+Tinh 25: P10=6.25, P90=8.75, Gap=2.50, N=10,242
+Tinh 44: P10=6.25, P90=8.75, Gap=2.50, N=6,896
+Tinh 51: P10=6.25, P90=8.75, Gap=2.50, N=7,325
+Tinh 57: P10=6.00, P90=8.50, Gap=2.50, N=7,374
+
+NAM 2022
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 657,421
+P90-P10 trung binh giua cac tinh: 3.0627
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 28: P10=4.75, P90=8.25, Gap=3.50, N=27,560
+Tinh 5: P10=4.25, P90=7.75, Gap=3.50, N=5,296
+Tinh 6: P10=4.75, P90=8.25, Gap=3.50, N=4,431
+Tinh 62: P10=4.75, P90=8.25, Gap=3.50, N=5,531
+Tinh 10: P10=5.00, P90=8.25, Gap=3.25, N=8,218
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=6.00, P90=8.50, Gap=2.50, N=6,988
+Tinh 2: P10=5.25, P90=8.00, Gap=2.75, N=36,217
+Tinh 37: P10=5.25, P90=8.00, Gap=2.75, N=12,317
+Tinh 48: P10=5.00, P90=7.75, Gap=2.75, N=20,266
+Tinh 54: P10=5.25, P90=8.00, Gap=2.75, N=10,171
+
+NAM 2023
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 682,134
+P90-P10 trung binh giua cac tinh: 2.9048
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 5: P10=3.75, P90=7.25, Gap=3.50, N=5,757
+Tinh 14: P10=4.50, P90=7.75, Gap=3.25, N=10,626
+Tinh 19: P10=4.75, P90=8.00, Gap=3.25, N=10,604
+Tinh 28: P10=4.50, P90=7.75, Gap=3.25, N=27,179
+Tinh 30: P10=4.75, P90=8.00, Gap=3.25, N=13,193
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=5.50, P90=8.00, Gap=2.50, N=7,441
+Tinh 57: P10=5.25, P90=7.75, Gap=2.50, N=7,157
+Tinh 61: P10=5.00, P90=7.50, Gap=2.50, N=5,241
+Tinh 10: P10=4.75, P90=7.50, Gap=2.75, N=8,047
+Tinh 11: P10=5.00, P90=7.75, Gap=2.75, N=2,566
+
+NAM 2024
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 704,682
+P90-P10 trung binh giua cac tinh: 3.1948
+P90-P10 trung vi giua cac tinh: 3.2500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 6: P10=4.75, P90=8.75, Gap=4.00, N=4,723
+Tinh 35: P10=4.50, P90=8.25, Gap=3.75, N=8,972
+Tinh 5: P10=4.50, P90=8.25, Gap=3.75, N=6,373
+Tinh 62: P10=5.25, P90=9.00, Gap=3.75, N=6,192
+Tinh 11: P10=5.50, P90=9.00, Gap=3.50, N=2,834
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=6.50, P90=9.00, Gap=2.50, N=7,570
+Tinh 2: P10=5.75, P90=8.50, Gap=2.75, N=36,613
+Tinh 25: P10=6.50, P90=9.25, Gap=2.75, N=11,201
+Tinh 42: P10=5.75, P90=8.50, Gap=2.75, N=9,758
+Tinh 48: P10=5.50, P90=8.25, Gap=2.75, N=21,488
+
+NAM 2025
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 476,472
+P90-P10 trung binh giua cac tinh: 4.5860
+P90-P10 trung vi giua cac tinh: 4.6500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 28: P10=4.00, P90=9.25, Gap=5.25, N=20,106
+Tinh 30: P10=4.10, P90=9.25, Gap=5.15, N=9,665
+Tinh 6: P10=3.85, P90=9.00, Gap=5.15, N=2,730
+Tinh 13: P10=4.00, P90=9.00, Gap=5.00, N=4,856
+Tinh 17: P10=4.00, P90=9.00, Gap=5.00, N=10,660
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=5.60, P90=9.25, Gap=3.65, N=5,132
+Tinh 53: P10=4.85, P90=8.75, Gap=3.90, N=6,276
+Tinh 60: P10=5.00, P90=9.00, Gap=4.00, N=2,597
+Tinh 49: P10=4.70, P90=8.75, Gap=4.05, N=5,473
+Tinh 2: P10=4.60, P90=8.75, Gap=4.15, N=25,045
+
+===========================================================================
+MON: GDCD
+===========================================================================
+
+NAM 2018
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 479,345
+P90-P10 trung binh giua cac tinh: 3.0437
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 14: P10=4.00, P90=7.75, Gap=3.75, N=7,403
+Tinh 5: P10=4.25, P90=8.00, Gap=3.75, N=4,179
+Tinh 62: P10=4.75, P90=8.50, Gap=3.75, N=3,669
+Tinh 13: P10=4.75, P90=8.25, Gap=3.50, N=5,108
+Tinh 23: P10=4.75, P90=8.25, Gap=3.50, N=6,555
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 2: P10=6.25, P90=8.75, Gap=2.50, N=22,916
+Tinh 27: P10=6.50, P90=9.00, Gap=2.50, N=4,780
+Tinh 44: P10=6.50, P90=9.00, Gap=2.50, N=3,234
+Tinh 47: P10=6.25, P90=8.75, Gap=2.50, N=6,326
+Tinh 56: P10=6.25, P90=8.75, Gap=2.50, N=5,295
+
+NAM 2019
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 494,153
+P90-P10 trung binh giua cac tinh: 3.0369
+P90-P10 trung vi giua cac tinh: 3.0000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 5: P10=4.25, P90=8.25, Gap=4.00, N=4,124
+Tinh 14: P10=4.25, P90=8.00, Gap=3.75, N=8,048
+Tinh 62: P10=5.00, P90=8.75, Gap=3.75, N=3,935
+Tinh 13: P10=5.25, P90=8.75, Gap=3.50, N=5,272
+Tinh 17: P10=5.25, P90=8.75, Gap=3.50, N=9,668
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 16: P10=6.75, P90=9.25, Gap=2.50, N=5,717
+Tinh 25: P10=6.75, P90=9.25, Gap=2.50, N=7,151
+Tinh 27: P10=6.75, P90=9.25, Gap=2.50, N=4,927
+Tinh 44: P10=6.75, P90=9.25, Gap=2.50, N=3,944
+Tinh 56: P10=6.50, P90=9.00, Gap=2.50, N=5,565
+
+NAM 2020
+--------------------------------------------------
+So tinh co du lieu: 62
+So thi sinh: 483,000
+P90-P10 trung binh giua cac tinh: 2.5556
+P90-P10 trung vi giua cac tinh: 2.5000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 5: P10=5.25, P90=9.00, Gap=3.75, N=4,432
+Tinh 14: P10=5.75, P90=9.25, Gap=3.50, N=8,650
+Tinh 23: P10=6.00, P90=9.25, Gap=3.25, N=6,762
+Tinh 35: P10=5.50, P90=8.75, Gap=3.25, N=6,296
+Tinh 6: P10=6.00, P90=9.25, Gap=3.25, N=3,440
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=7.75, P90=9.50, Gap=1.75, N=4,264
+Tinh 16: P10=7.50, P90=9.50, Gap=2.00, N=5,637
+Tinh 2: P10=7.25, P90=9.25, Gap=2.00, N=25,238
+Tinh 25: P10=7.50, P90=9.50, Gap=2.00, N=7,505
+Tinh 27: P10=7.75, P90=9.75, Gap=2.00, N=4,952
+
+NAM 2021
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 532,237
+P90-P10 trung binh giua cac tinh: 2.7532
+P90-P10 trung vi giua cac tinh: 2.7500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 5: P10=5.50, P90=9.25, Gap=3.75, N=4,440
+Tinh 35: P10=5.75, P90=9.25, Gap=3.50, N=5,946
+Tinh 40: P10=6.00, P90=9.50, Gap=3.50, N=11,425
+Tinh 6: P10=6.05, P90=9.50, Gap=3.45, N=3,463
+Tinh 17: P10=6.50, P90=9.75, Gap=3.25, N=10,655
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 16: P10=8.00, P90=9.75, Gap=1.75, N=6,448
+Tinh 44: P10=8.00, P90=9.75, Gap=1.75, N=5,019
+Tinh 24: P10=7.75, P90=9.75, Gap=2.00, N=5,155
+Tinh 25: P10=7.75, P90=9.75, Gap=2.00, N=8,267
+Tinh 27: P10=8.00, P90=10.00, Gap=2.00, N=5,362
+
+NAM 2022
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 554,343
+P90-P10 trung binh giua cac tinh: 2.5317
+P90-P10 trung vi giua cac tinh: 2.5000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 5: P10=5.25, P90=8.75, Gap=3.50, N=4,705
+Tinh 35: P10=5.50, P90=8.75, Gap=3.25, N=7,299
+Tinh 31: P10=6.25, P90=9.25, Gap=3.00, N=8,440
+Tinh 32: P10=6.00, P90=9.00, Gap=3.00, N=5,464
+Tinh 38: P10=6.25, P90=9.25, Gap=3.00, N=8,777
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 16: P10=7.75, P90=9.50, Gap=1.75, N=6,424
+Tinh 44: P10=7.75, P90=9.50, Gap=1.75, N=4,976
+Tinh 25: P10=7.50, P90=9.50, Gap=2.00, N=7,640
+Tinh 27: P10=7.50, P90=9.50, Gap=2.00, N=5,725
+Tinh 3: P10=7.50, P90=9.50, Gap=2.00, N=12,494
+
+NAM 2023
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 565,452
+P90-P10 trung binh giua cac tinh: 2.7341
+P90-P10 trung vi giua cac tinh: 2.7500
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 5: P10=5.25, P90=9.00, Gap=3.75, N=5,048
+Tinh 35: P10=5.50, P90=9.00, Gap=3.50, N=7,431
+Tinh 62: P10=5.75, P90=9.25, Gap=3.50, N=5,148
+Tinh 13: P10=6.25, P90=9.50, Gap=3.25, N=5,954
+Tinh 14: P10=6.25, P90=9.50, Gap=3.25, N=9,144
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 16: P10=8.25, P90=9.75, Gap=1.50, N=6,934
+Tinh 44: P10=8.00, P90=9.75, Gap=1.75, N=5,152
+Tinh 25: P10=7.75, P90=9.75, Gap=2.00, N=8,067
+Tinh 27: P10=7.75, P90=9.75, Gap=2.00, N=6,142
+Tinh 15: P10=7.50, P90=9.75, Gap=2.25, N=9,737
+
+NAM 2024
+--------------------------------------------------
+So tinh co du lieu: 63
+So thi sinh: 583,609
+P90-P10 trung binh giua cac tinh: 2.4683
+P90-P10 trung vi giua cac tinh: 2.5000
+
+5 TINH CO KHOANG CACH LON NHAT:
+Tinh 5: P10=5.50, P90=8.75, Gap=3.25, N=5,613
+Tinh 62: P10=5.75, P90=9.00, Gap=3.25, N=5,307
+Tinh 13: P10=6.25, P90=9.25, Gap=3.00, N=6,155
+Tinh 14: P10=6.25, P90=9.25, Gap=3.00, N=9,401
+Tinh 34: P10=6.00, P90=9.00, Gap=3.00, N=9,993
+
+5 TINH CO KHOANG CACH NHO NHAT:
+Tinh 44: P10=8.00, P90=9.50, Gap=1.50, N=5,185
+Tinh 16: P10=8.00, P90=9.75, Gap=1.75, N=7,746
+Tinh 27: P10=7.75, P90=9.50, Gap=1.75, N=6,197
+Tinh 15: P10=7.50, P90=9.50, Gap=2.00, N=10,396
+Tinh 2: P10=7.25, P90=9.25, Gap=2.00, N=29,330

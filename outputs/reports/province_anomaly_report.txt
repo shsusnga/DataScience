@@ -1,0 +1,145 @@
+PROVINCE ANOMALY DETECTION REPORT
+===========================================================================
+Subject: Toan
+Period: 2018 - 2025
+Method: Robust Z-score
+Anomaly threshold: |Z| > 3.5
+Score change = Current year mean - Previous year mean
+
+===========================================================================
+1. GENERAL INFORMATION
+===========================================================================
+Total observations: 439
+Total years: 7
+Total anomaly cases: 6
+Anomaly rate: 1.37%
+
+===========================================================================
+2. YEARLY STATISTICAL SUMMARY
+===========================================================================
+
+YEAR 2019
+--------------------------------------------------
+Number of provinces: 63
+Median score change: 0.7747
+Average score change: 0.7463
+Average absolute change: 0.7463
+MAD: 0.0938
+Anomaly count: 1
+
+YEAR 2020
+--------------------------------------------------
+Number of provinces: 62
+Median score change: 1.0225
+Average score change: 1.0189
+Average absolute change: 1.0189
+MAD: 0.0509
+Anomaly count: 1
+
+YEAR 2021
+--------------------------------------------------
+Number of provinces: 62
+Median score change: -0.0734
+Average score change: -0.0378
+Average absolute change: 0.1491
+MAD: 0.0924
+Anomaly count: 2
+
+YEAR 2022
+--------------------------------------------------
+Number of provinces: 63
+Median score change: -0.1525
+Average score change: -0.1373
+Average absolute change: 0.1485
+MAD: 0.0617
+Anomaly count: 0
+
+YEAR 2023
+--------------------------------------------------
+Number of provinces: 63
+Median score change: -0.2377
+Average score change: -0.2373
+Average absolute change: 0.2387
+MAD: 0.0435
+Anomaly count: 1
+
+YEAR 2024
+--------------------------------------------------
+Number of provinces: 63
+Median score change: 0.1855
+Average score change: 0.2037
+Average absolute change: 0.2037
+MAD: 0.0535
+Anomaly count: 1
+
+YEAR 2025
+--------------------------------------------------
+Number of provinces: 63
+Median score change: -1.6572
+Average score change: -1.6844
+Average absolute change: 1.6844
+MAD: 0.1027
+Anomaly count: 0
+
+===========================================================================
+3. POTENTIAL ANOMALY CASES
+===========================================================================
+
+Province 34 - Year 2020
+Previous mean: 5.5494
+Current mean: 6.1999
+Score change: +0.6505
+Robust Z-score: -4.9289
+Classification: Lower than yearly trend
+Student count: 7,269
+
+Province 14 - Year 2019
+Previous mean: 3.4020
+Current mean: 3.5031
+Score change: +0.1011
+Robust Z-score: -4.8467
+Classification: Lower than yearly trend
+Student count: 10,425
+
+Province 43 - Year 2023
+Previous mean: 6.2323
+Current mean: 6.2778
+Score change: +0.0455
+Robust Z-score: 4.3964
+Classification: Higher than yearly trend
+Student count: 10,752
+
+Province 14 - Year 2021
+Previous mean: 4.7562
+Current mean: 5.2591
+Score change: +0.5029
+Robust Z-score: 4.2066
+Classification: Higher than yearly trend
+Student count: 11,034
+
+Province 9 - Year 2024
+Previous mean: 5.6024
+Current mean: 6.0875
+Score change: +0.4852
+Robust Z-score: 3.7799
+Classification: Higher than yearly trend
+Student count: 8,789
+
+Province 5 - Year 2021
+Previous mean: 4.5036
+Current mean: 4.9156
+Score change: +0.4120
+Robust Z-score: 3.5427
+Classification: Higher than yearly trend
+Student count: 5,458
+
+===========================================================================
+4. INTERPRETATION
+===========================================================================
+Robust Z-score identifies provinces whose yearly score changes differ substantially from the median change of other provinces in the same year.
+
+A positive Robust Z-score indicates a change higher than the yearly median. A negative score indicates a change lower than the yearly median.
+
+Cases exceeding the threshold are statistical signals requiring further investigation. They do not establish examination fraud or other misconduct.
+
+Limitations: Results depend on the availability and comparability of yearly data. Changes in exam difficulty, candidate composition and other common factors should be considered before drawing conclusions.
